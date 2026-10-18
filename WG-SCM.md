@@ -1,0 +1,18 @@
+[All projects](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/Home) · [CPP](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CPP) · [EP](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/EP) · [CAS](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/WG-CAS) · [CPIP](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/WG-CPIP) · [SCM](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/WG-SCM)
+
+# SCM — Shape and Color Measurement
+
+## CPP projects
+
+| Project number | Project status | Working group | Project kind | Project lead | Project title |
+| --- | --- | --- | --- | --- | --- |
+
+No projects listed.
+
+
+## EP projects
+
+| Project number | Project status | Working group | Project kind | Project lead | Project title |
+| --- | --- | --- | --- | --- | --- |
+
+No projects listed.
