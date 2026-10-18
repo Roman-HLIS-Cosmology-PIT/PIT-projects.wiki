@@ -6,8 +6,7 @@
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
-
-No projects listed.
+| [CPIP1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CPIP1) | ![Open](https://img.shields.io/static/v1?label=&message=Open&color=white) | CPIP | CPP | — | [Test CPP](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CPIP1) |
 
 
 ## EP projects
