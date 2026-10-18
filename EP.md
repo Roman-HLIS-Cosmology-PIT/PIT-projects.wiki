@@ -6,5 +6,5 @@
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
-
-No projects listed.
+| [CAS1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) | Active | CAS | EP | Axel 2 · [aguinottest](https://github.com/aguinottest) | [Test project 2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) |
+| [SCM2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) | Active | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is a test project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) |

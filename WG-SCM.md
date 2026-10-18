@@ -6,12 +6,11 @@
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
-| [SCM1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM1) | Open | SCM | CPP | — | [Validation of metadetection implementation on IMCOM coadds for the Roman Space Telescope](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM1) |
+| [SCM1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM1) | Active | SCM | CPP | Axel Guinot · [aguinot](https://github.com/aguinot) | [Validation of metadetection implementation on IMCOM coadds for the Roman Space Telescope](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM1) |
 
 
 ## EP projects
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
-
-No projects listed.
+| [SCM2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) | Active | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is a test project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) |

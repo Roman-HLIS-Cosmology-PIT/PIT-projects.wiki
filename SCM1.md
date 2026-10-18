@@ -2,17 +2,15 @@
 
 # SCM1 — Validation of metadetection implementation on IMCOM coadds for the Roman Space Telescope
 
-![Open](https://img.shields.io/static/v1?label=status&message=Open&color=white)
+![Active](https://img.shields.io/static/v1?label=status&message=Active&color=blue)
 
 [Update this project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/issues/new?template=update-project.yml&project_number=SCM1&title=Update+SCM1)
-
-[Claim a CPP](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/issues/new?template=claim-cpp.yml)
 
 **Project kind:** CPP
 
 **Project leads:**
 
-None assigned.
+- Axel Guinot · [aguinot](https://github.com/aguinot)
 
 **Working group:** SCM — Shape and Color Measurement
 
@@ -44,7 +42,7 @@ None provided.
 
 [View issues on GitHub](https://github.com/aguinot/metacoadd/issues)
 
-Last refreshed: 2026-10-18 03:52:53 (UTC).
+Last refreshed: 2026-10-18 04:05:03 (UTC).
 
 | Issue | Title |
 | --- | --- |
