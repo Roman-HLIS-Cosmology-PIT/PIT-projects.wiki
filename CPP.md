@@ -6,5 +6,4 @@
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
-
-No projects listed.
+| [SCM1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM1) | Open | SCM | CPP | — | [Validation of metadetection implementation on IMCOM coadds for the Roman Space Telescope](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM1) |
