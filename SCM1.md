@@ -2,7 +2,7 @@
 
 # SCM1 — Validation of metadetection implementation on IMCOM coadds for the Roman Space Telescope
 
-![Active](https://img.shields.io/static/v1?label=status&message=Active&color=blue)
+![Active](https://img.shields.io/static/v1?label=&message=Active&color=green)
 
 [Update this project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/issues/new?template=update-project.yml&project_number=SCM1&title=Update+SCM1)
 
@@ -42,7 +42,7 @@ None provided.
 
 [View issues on GitHub](https://github.com/aguinot/metacoadd/issues)
 
-Last refreshed: 2026-10-18 04:06:37 (UTC).
+Last refreshed: 2026-10-18 04:22:37 (UTC).
 
 | Issue | Title |
 | --- | --- |
