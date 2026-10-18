@@ -2,7 +2,7 @@
 
 # SCM3 — This is test 3
 
-![Active](https://img.shields.io/static/v1?label=&message=Active&color=green)
+![Paused](https://img.shields.io/static/v1?label=&message=Paused&color=grey)
 
 [Update this project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/issues/new?template=update-project.yml&project_number=SCM3&title=Update+SCM3)
 

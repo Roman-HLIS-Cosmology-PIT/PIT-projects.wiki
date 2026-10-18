@@ -14,4 +14,4 @@
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
 | [SCM2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) | ![Internal review](https://img.shields.io/static/v1?label=&message=Internal+review&color=orange) | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is a test project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) |
-| [SCM3](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM3) | ![Active](https://img.shields.io/static/v1?label=&message=Active&color=green) | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is test 3](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM3) |
+| [SCM3](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM3) | ![Paused](https://img.shields.io/static/v1?label=&message=Paused&color=grey) | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is test 3](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM3) |
