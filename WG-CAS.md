@@ -14,4 +14,4 @@ No projects listed.
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
-| [CAS1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) | ![Active](https://img.shields.io/static/v1?label=&message=Active&color=green) | CAS | EP | Axel 2 · [aguinottest](https://github.com/aguinottest) | [Test project 2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) |
+| [CAS1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) | ![Completed](https://img.shields.io/static/v1?label=&message=Completed&color=blue) | CAS | EP | Axel 2 · [aguinottest](https://github.com/aguinottest) | [Test project 2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) |

@@ -2,7 +2,7 @@
 
 # CAS1 — Test project 2
 
-![Active](https://img.shields.io/static/v1?label=&message=Active&color=green)
+![Completed](https://img.shields.io/static/v1?label=&message=Completed&color=blue)
 
 [Update this project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/issues/new?template=update-project.yml&project_number=CAS1&title=Update+CAS1)
 
