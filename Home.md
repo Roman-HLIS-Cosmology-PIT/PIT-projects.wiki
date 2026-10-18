@@ -14,6 +14,7 @@
 
 | Project number | Project status | Working group | Project kind | Project lead | Project title |
 | --- | --- | --- | --- | --- | --- |
+| [CAS2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS2) | ![Active](https://img.shields.io/static/v1?label=&message=Active&color=green) | CAS | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is project 4](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS2) |
 | [SCM2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) | ![Internal review](https://img.shields.io/static/v1?label=&message=Internal+review&color=orange) | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is a test project](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM2) |
 | [SCM3](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM3) | ![Paused](https://img.shields.io/static/v1?label=&message=Paused&color=grey) | SCM | EP | Axel G · [aguinot](https://github.com/aguinot) | [This is test 3](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/SCM3) |
 | [CAS1](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) | ![Completed](https://img.shields.io/static/v1?label=&message=Completed&color=blue) | CAS | EP | Axel 2 · [aguinottest](https://github.com/aguinottest) | [Test project 2](https://github.com/Roman-HLIS-Cosmology-PIT/PIT-projects/wiki/CAS1) |
