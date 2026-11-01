@@ -45,7 +45,7 @@ None provided.
 
 [View issues on GitHub](https://github.com/aguinot/metacoadd/issues)
 
-Last refreshed: 2026-10-31 00:40:18 (UTC).
+Last refreshed: 2026-11-01 00:47:29 (UTC).
 
 | Issue | Title |
 | --- | --- |
